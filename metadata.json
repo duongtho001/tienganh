@@ -1,0 +1,7 @@
+{
+  "name": "English Global Success - Grade 3",
+  "description": "An interactive web application to help 3rd-grade students learn English based on the 'Global Success' curriculum. Features engaging activities like flashcards, matching games, and pronunciation practice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

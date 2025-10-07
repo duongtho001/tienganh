@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>English Global Success - Grade 3</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                primary: '#007BFF',
+                secondary: '#FFC107',
+                background: '#F0F4F8',
+                text: '#334155',
+                light: '#E0F2FE',
+                success: '#28A745',
+                danger: '#DC3545',
+              },
+            },
+            fontFamily: {
+              sans: ['"Comic Sans MS"', 'cursive', 'sans-serif'],
+            },
+            keyframes: {
+              bounceIn: {
+                '0%, 20%, 50%, 80%, 100%': { transform: 'translateY(0)' },
+                '40%': { transform: 'translateY(-30px)' },
+                '60%': { transform: 'translateY(-15px)' }
+              },
+              pulse: {
+                '0%, 100%': { opacity: 1, transform: 'scale(1)' },
+                '50%': { opacity: .8, transform: 'scale(1.05)' }
+              }
+            },
+            animation: {
+              bounceIn: 'bounceIn 1s ease',
+              pulse: 'pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            }
+          },
+        },
+      };
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-brand-background">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
